@@ -1,15 +1,7 @@
-buildscript {
-    repositories {
-        mavenCentral()
-    }
-    dependencies {
-        classpath "com.github.jengelman.gradle.plugins:shadow:6.0.0"
-    }
-}
-
 plugins {
     id 'java'
     id "com.github.davidmc24.gradle.plugin.avro" version "1.0.0"
+    id "com.github.johnrengelman.shadow" version "8.1.1"
 }
 
 group 'io.confluent'
@@ -22,8 +14,6 @@ repositories {
         url "https://packages.confluent.io/maven"
     }
 }
-
-apply plugin: "com.github.johnrengelman.shadow"
 
 dependencies {
     implementation "org.apache.avro:avro:1.10.2"
